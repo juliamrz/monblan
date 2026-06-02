@@ -1,0 +1,22 @@
+.stat-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  margin-left: var(--gap-xs);
+}
+
+.stat-item {
+  display: flex;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-right: 16px;
+
+  &:first-of-type {
+    margin-right: 28px;
+  }
+
+  dt {
+    font-weight: 700;
+  }
+}

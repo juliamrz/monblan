@@ -1,0 +1,23 @@
+@import "libs/datepicker.min.css";
+@import "variables.css";
+@import "modules/header.css";
+@import "modules/stats.css";
+@import "modules/btn.css";
+@import "modules/dateFilter.css";
+@import "modules/posts.css";
+@import "modules/viewToggle.css";
+
+body {
+  background-image: url('../assets/bg-top.svg'), url('../assets/bg-bottom.svg');
+  background-position: left top, right bottom;
+  background-repeat: no-repeat, no-repeat;
+  background-size: 44vw, 14vw;
+}
+
+.content {
+  width: 100%;
+  max-width: var(--content-max-width);
+  display: grid;
+  justify-self: center;
+  padding: var(--content-padding);
+}

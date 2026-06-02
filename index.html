@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>monblanproject</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__logo">
+      <img class="logo" src="assets/logo.svg" alt="logo" />
+    </div>
+    <div>
+      <div class="header__title">
+        <h1>monblanproject</h1>
+        <p class="header__badge">Start on <time datetime="2016-02-17">17-02-2016</time></p>
+      </div>
+      <dl class="stat-list">
+        <div class="stat-item">
+          <dt>870</dt> <dd>posts</dd>
+        </div>
+        <div class="stat-item">
+          <dt>11,787</dt> <dd>followers</dd>
+        </div>
+        <div class="stat-item">
+          <dt>112</dt><dd>following</dd>
+        </div>
+      </dl>
+      <div class="date-filter">
+        <span class="date-filter__title">Date</span>
+        <div class="date-input">
+          <input id="from" type="text" placeholder="from" readonly />
+          <button class="date-input__btn clear-btn"><img src="assets/close-icon.svg" alt="close icon" /></button>
+          <button class="date-input__btn calendar-btn"><img src="assets/calendar-icon.svg" alt="calendar icon" /></button>
+        </div>
+        <div class="date-input">
+          <input id="to" type="text" placeholder="to" readonly />
+          <button class="date-input__btn clear-btn"><img src="assets/close-icon.svg" alt="close icon" /></button>
+          <button class="date-input__btn calendar-btn"><img src="assets/calendar-icon.svg" alt="calendar icon" /></button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="content">
+      <div class="view-toggle">
+        <button class="view-toggle__btn view-toggle__btn--active" data-view="list">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="6" height="6" fill="#C8C8C8"/>
+            <rect x="8" width="6" height="6" fill="#C8C8C8"/>
+            <rect x="16" width="6" height="6" fill="#C8C8C8"/>
+            <rect y="8" width="6" height="6" fill="#C8C8C8"/>
+            <rect y="16" width="6" height="6" fill="#C8C8C8"/>
+            <rect x="8" y="8" width="6" height="6" fill="#C8C8C8"/>
+            <rect x="8" y="16" width="6" height="6" fill="#C8C8C8"/>
+            <rect x="16" y="8" width="6" height="6" fill="#C8C8C8"/>
+            <rect x="16" y="16" width="6" height="6" fill="#C8C8C8"/>
+          </svg>
+        </button>
+        <button class="view-toggle__btn" data-view="grid">
+          <svg width="24" height="22" viewBox="0 0 24 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="6" height="6" fill="#C8C7C7"/>
+            <rect y="8" width="6" height="6" fill="#C8C7C7"/>
+            <rect y="16" width="6" height="6" fill="#C8C7C7"/>
+            <rect x="9" y="10" width="15" height="2" fill="#C8C7C7"/>
+            <rect x="9" y="18" width="15" height="2" fill="#C8C7C7"/>
+            <rect x="9" y="2" width="15" height="2" fill="#C8C7C7"/>
+          </svg>
+        </button>
+      </div>
+      <section class="post-list" id="postList" data-view="list"></section>
+      <button class="btn btn--secondary btn-load">load more</button>
+    </div>
+  </main>
+  <script src="js/libs/datepicker.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+
+</body>
+
+</html>

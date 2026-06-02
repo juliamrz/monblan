@@ -1,0 +1,127 @@
+.date-filter {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-top: 14px;
+
+  @media (max-width: 619px) {
+    margin-top: 5px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .date-filter__title {
+    padding-right: 11px;
+  }
+
+  .date-input {
+    position: relative;
+    width: 162px;
+    margin-right: 24px;
+
+    input {
+      position: relative;
+      z-index: 10;
+    }
+
+    &.date-input:first-of-type {
+      @media (max-width: 619px) {
+       margin-bottom: 4px;
+      }
+    }
+  }
+
+  .date-input__btn {
+    position: absolute;
+    background-color: #EBEBEB;
+    width: 26px;
+    height: 26px;
+    top: 1px;
+    right: 1px;
+    border-left: 1px solid #DEDEDE;
+  }
+
+  .clear-btn {
+    right: 27px;
+    display: none;
+    z-index: 12;
+  }
+
+  .date-input:has(input:not(:placeholder-shown)) .clear-btn {
+    display: inline-flex;
+  }
+
+  .calendar-btn {
+    border-radius: 0 2px 2px 0;
+  }
+
+  .qs-datepicker {
+    font-family: Roboto, sans-serif;
+  }
+
+  .qs-month-year, .qs-day {
+    color: #000000;
+    font-weight: 700;
+  }
+  .qs-month-year {
+    font-size: 14px;
+  }
+
+  .qs-day, .qs-num {
+    font-size: 13px;
+  }
+
+  .qs-num {
+    margin: 2px 0;
+  }
+
+  .qs-datepicker-container {
+    width: 200px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border-color: #D2D1D2;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    overflow: initial;
+
+    &:before {
+      content: "";
+      position: absolute;
+      top: -7px;
+      left: 20px;
+      border: 7px solid transparent;
+      border-bottom-color: #D2D1D2;
+      border-top: 0;
+    }
+
+    &:after {
+      content: "";
+      position: absolute;
+      top: -5px;
+      left: 21px;
+      border: 6px solid transparent;
+      border-bottom-color: white;
+      border-top: 0;
+    }
+  }
+
+  .qs-controls {
+    background: none;
+    padding: 5px 9px;
+  }
+
+  .qs-arrow.qs-left:after {
+    content: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 14 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10.2608 3.5L11.0833 4.3225L8.41159 7L11.0833 9.6775L10.2608 10.5L6.76075 7L10.2608 3.5Z' fill='black'/%3E%3Cpath d='M6.41676 3.5L7.23926 4.3225L4.56759 7L7.23926 9.6775L6.41676 10.5L2.91676 7L6.41676 3.5Z' fill='black'/%3E%3C/svg%3E");
+    border: initial;
+  }
+
+  .qs-arrow.qs-right:after {
+    content: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 14 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.73925 3.5L2.91675 4.3225L5.58841 7L2.91675 9.6775L3.73925 10.5L7.23925 7L3.73925 3.5Z' fill='black'/%3E%3Cpath d='M7.58324 3.5L6.76074 4.3225L9.43241 7L6.76074 9.6775L7.58324 10.5L11.0832 7L7.58324 3.5Z' fill='black'/%3E%3C/svg%3E");
+    border: initial;
+  }
+
+  .qs-current {
+    text-decoration: initial;
+    background-color: #3D8EDA;
+    color: white;
+  }
+}

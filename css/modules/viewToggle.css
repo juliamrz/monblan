@@ -1,0 +1,13 @@
+.view-toggle {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--gap-xl);
+  margin-right: 4px;
+  margin-bottom: var(--gap-xl);
+}
+
+.view-toggle__btn--active {
+  rect {
+    fill: var(--color-primary);
+  }
+}

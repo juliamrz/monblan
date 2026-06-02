@@ -1,0 +1,136 @@
+.post-list {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  margin-top: 2px;
+}
+
+.post {
+  width: 100%;
+  background-color: white;
+  transition: box-shadow 0.2s ease-out;
+
+  &:hover {
+    cursor: pointer;
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.12);
+  }
+
+  .post-card {
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .post-stats {
+    display: flex;
+    gap: 20px;
+  }
+
+  .post-stats-item {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    gap: 8px;
+    grid-auto-columns: max-content;
+  }
+}
+
+.post-list[data-view='list'] {
+  .post {
+    display: grid;
+    grid-template-columns: 86px 1fr;
+    gap: 30px;
+    width: 100%;
+
+    @media (max-width: 619px) {
+      gap: 16px;
+    }
+  }
+
+  .post-body {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+
+    @media (max-width: 619px) {
+      grid-template-columns: initial;
+    }
+  }
+
+  .post-card {
+    @media (max-width: 619px) {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+  }
+
+  .post-title {
+    padding-bottom: 3px;
+
+    @media (max-width: 619px) {
+      min-width: 100px;
+    }
+
+    @media (max-width: 369px) {
+      min-width: 80px;
+      font-size: 13px;
+    }
+  }
+
+  .post-img {
+    width: 86px;
+    height: 86px;
+  }
+
+  .post-stats {
+    @media (max-width: 369px) {
+      font-size: 13px;
+      gap: 10px;
+    }
+  }
+
+  .post-stats-item {
+    @media (max-width: 369px) {
+      gap: 4px;
+    }
+  }
+}
+
+.post-list[data-view='grid'] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(203px, 1fr));
+  gap: 8px;
+
+  .post-body {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 9px 12px 16px;
+  }
+
+  .post-card:nth-of-type(2) {
+    margin-left: 14px;
+  }
+
+  .post-card:last-of-type {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    margin-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+
+    .post-title {
+      font-size: 14px;
+    }
+  }
+
+  .post-stats {
+    display: grid;
+    gap: 4px;
+    margin-top: 4px;
+  }
+
+  .post-img {
+    width: 100%;
+  }
+}

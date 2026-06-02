@@ -1,0 +1,26 @@
+.btn {
+  text-transform: uppercase;
+  border-radius: var(--radius-btn);
+  border-width: 1px;
+  border-style: solid;
+  min-height: 28px;
+  padding-inline: 24px;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+
+  &.btn--secondary {
+    color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    transition: color 0.2s ease-out;
+  }
+
+  &:hover {
+    cursor: pointer;
+    color: var(--color-secondary-hover);
+  }
+}
+
+.btn-load {
+  justify-self: center;
+  margin-top: var(--gap-md);
+}
